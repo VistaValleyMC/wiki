@@ -10,7 +10,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.3",
+    "@astrojs/starlight": "^0.43.4",
     "@fontsource-variable/anuphan": "^5.3.1",
     "astro": "7.5.1",
     "sharp": "^0.35.6",
